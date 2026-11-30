@@ -1,0 +1,21 @@
+# Dependências, caches e saída de build
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+.firebase/
+*.log
+
+# Configuração e credenciais locais
+.env
+.env.*
+!.env.example
+credenciais/
+secrets/
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+application_default_credentials.json
+*.pem
+*.key
